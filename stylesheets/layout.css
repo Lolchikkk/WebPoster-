@@ -1,5 +1,15 @@
-.h1 {
-  background-color: green;
-  color: aqua;
-  size: 30px;
+body {
+  width: 1440px;
+  display: block;
+  margin: 0 auto;
+  background-color: #000000;
+  font-family: "Pixelify Sans", sans-serif;
+  font-weight: 400;
+}
+
+h1 {
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  color: rgb(255, 0, 0);
 }
